@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+*.zip
+.qa/
+.DS_Store
+.npm-cache/
+.sites-runtime/
+outputs/
+.openai/

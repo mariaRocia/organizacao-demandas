@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.openai
+.env
+.env.*
+.npm-cache
+.qa
+.sites-runtime
+outputs
+scripts
+*.log
+*.zip
