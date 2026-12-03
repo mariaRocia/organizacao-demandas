@@ -10,8 +10,6 @@
    cd organizacao-demandas
    ```
 
-Após a instalação, abra o Docker Desktop e aguarde a inicialização. No Windows, use o modo de containers Linux.
-
 ## Configuração e Execução
 
 ### 1. Subindo o ambiente com Docker
